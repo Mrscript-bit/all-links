@@ -1,1 +1,19 @@
-# all-links
+https://wispserver.dev/
+https://andrewdavidsonphotography.com/
+https://byod.geeked.wtf/
+https://l.fanqyxl.net/
+https://sk1d-c0.de/
+https://doxwind.xyz/
+https://shittyhosting.net/
+https://dont-go-to.4096.one/
+https://lucide-ai-is-goated.barabesta.is/
+https://ixl.learning.englishskills.readingskills.barabesta.is/
+https://ireadylearning.reading.mypath.installgentoo.com/
+https://aleks-knowledgecheck-53percent-done.installgentoo.com/
+https://freaky-diddlr.networkguru.com/
+https://reading-and-english-work-at-i-excel.govt.hu/
+https://login-canvas-instructure-almost-done.mikata.ru/ 
+https://diddlrs-freaky-link.mysaol.com/
+https://the-raids-have-ended.networkguru.com/
+https://cdn.jsdelivr.net/gh/lucideproxy/svg@latest/logo.svg
+https://unpkg.com/browselucide@latest/logo.svg
